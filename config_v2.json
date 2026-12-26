@@ -18889,9 +18889,9 @@
     "genuine": {
         "id": "genuine",
         "createdAt": "2026-08-19T09:34:29.411000+00:00",
-        "updatedAt": "2026-08-22T13:01:09.187000+00:00",
+        "updatedAt": "2026-12-26T13:27:13.715000+00:00",
         "publishedAt": "2026-08-21T03:30:03.296000+00:00",
-        "revisedAt": "2026-08-22T13:01:09.187000+00:00",
+        "revisedAt": "2026-12-26T13:27:13.715000+00:00",
         "name": "ジェニュイン",
         "cn_name": "",
         "en": "Genuine",
@@ -18947,6 +18947,27 @@
                 },
                 "image": {
                     "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0a9a194156a14806a64bd462f090e0b3/genuine_01.png",
+                    "height": 1980,
+                    "width": 1125
+                }
+            },
+            {
+                "fieldId": "visual",
+                "name": {
+                    "id": "v-002",
+                    "createdAt": "2024-01-22T06:32:07.522000+00:00",
+                    "updatedAt": "2024-01-22T06:32:07.522000+00:00",
+                    "publishedAt": "2024-01-22T06:32:07.522000+00:00",
+                    "revisedAt": "2024-01-22T06:32:07.522000+00:00",
+                    "title": "勝負服"
+                },
+                "thumb": {
+                    "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7cc5dc4f95124032b750d73c6241191c/genuine_02_thumb.png",
+                    "height": 198,
+                    "width": 198
+                },
+                "image": {
+                    "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ff809a48c99043aabf1bbd0b6d7f86ef/genuine_02.png",
                     "height": 1980,
                     "width": 1125
                 }
