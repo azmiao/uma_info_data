@@ -22132,6 +22132,122 @@
             "chase": "C"
         }
     },
+    "maurice": {
+        "id": "maurice",
+        "createdAt": "2026-12-28T03:21:53.445000+00:00",
+        "updatedAt": "2026-12-31T13:35:35.477000+00:00",
+        "publishedAt": "2026-12-31T13:35:35.477000+00:00",
+        "revisedAt": "2026-12-31T13:35:35.477000+00:00",
+        "name": "モーリス",
+        "cn_name": "",
+        "en": "Maurice",
+        "catch": "もっと集中して頑張ります。\nもっと速くなりたいですから！",
+        "cv": "水野朔",
+        "category": [
+            "ウマ娘"
+        ],
+        "affiliation": {
+            "id": "",
+            "createdAt": null,
+            "updatedAt": null,
+            "publishedAt": null,
+            "revisedAt": null,
+            "title": ""
+        },
+        "earring": [],
+        "color_main": "#b0495a",
+        "color_sub": "#f5e2a4",
+        "birthday": "3月2日",
+        "height": "159cm",
+        "weight": "進化中",
+        "size": "B87・W56・H85",
+        "detail": "おっとり優しい性格の、いわゆる草食系なウマ娘。\n真面目で謙虚ないい子だが、正直あまり目立たない平凡な子……と周囲には言われがち。\nしかし、己の感情を燃料にした怪物的な『集中力』、という無二の才能を武器に、確実に爆発的に成長中。\n尊敬する先輩グラスワンダーと共に修行に励んでいる。",
+        "movie_id": "",
+        "is_top": null,
+        "is_music": false,
+        "list_thumb": {
+            "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/f94a3fed143448f98ecf00ffa7dade79/maurice_list.png",
+            "height": 389,
+            "width": 296
+        },
+        "top_thumb": {
+            "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5bd90c8f22c4440bba31f7955db671ba/maurice_top.png",
+            "height": 680,
+            "width": 680
+        },
+        "visual": [
+            {
+                "fieldId": "visual",
+                "name": {
+                    "id": "v-001",
+                    "createdAt": "2024-01-22T06:32:14.141000+00:00",
+                    "updatedAt": "2024-01-22T06:32:14.141000+00:00",
+                    "publishedAt": "2024-01-22T06:32:14.141000+00:00",
+                    "revisedAt": "2024-01-22T06:32:14.141000+00:00",
+                    "title": "制服"
+                },
+                "thumb": {
+                    "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/58bd8f15ad8f46d8bf1435bcda2304df/maurice_01_thumb.png",
+                    "height": 198,
+                    "width": 198
+                },
+                "image": {
+                    "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6a780a8a0c38441a927ef0d236c12ee4/maurice_01.png",
+                    "height": 1980,
+                    "width": 1125
+                }
+            },
+            {
+                "fieldId": "visual",
+                "name": {
+                    "id": "v-002",
+                    "createdAt": "2024-01-22T06:32:07.522000+00:00",
+                    "updatedAt": "2024-01-22T06:32:07.522000+00:00",
+                    "publishedAt": "2024-01-22T06:32:07.522000+00:00",
+                    "revisedAt": "2024-01-22T06:32:07.522000+00:00",
+                    "title": "勝負服"
+                },
+                "thumb": {
+                    "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cd4e3b25660f41918b57fe4e2d32ffff/maurice_02_thumb.png",
+                    "height": 198,
+                    "width": 198
+                },
+                "image": {
+                    "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/f5a0521227824b94a756bfbe73d011ab/maurice_02.png",
+                    "height": 1980,
+                    "width": 1125
+                }
+            }
+        ],
+        "voice": {
+            "url": "https://files.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2a440899141247bd9cb1fc3bc8ebd56f/maurice_voice.mp3"
+        },
+        "download": {
+            "fieldId": "download",
+            "icon": {
+                "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/308ab8693022452b996315e4881ad65d/maurice_icon.png",
+                "height": 400,
+                "width": 400
+            },
+            "header": {
+                "url": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2b501cfe58f24f1aa9194bb8c5f967d6/maurice_header.png",
+                "height": 500,
+                "width": 1500
+            }
+        },
+        "adapt": {
+            "grass": "",
+            "mud": "",
+            "short": "",
+            "mile": "",
+            "middle": "",
+            "long": "",
+            "run_away": "",
+            "first": "",
+            "center": "",
+            "chase": ""
+        }
+    },
     "winmarilyn": {
         "id": "winmarilyn",
         "createdAt": "2026-10-24T04:24:56.600000+00:00",
